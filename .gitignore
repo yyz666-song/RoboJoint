@@ -1,0 +1,23 @@
+# Build outputs & packaged artifacts (published via GitHub Releases)
+bin/
+obj/
+dist/
+release/
+_release_assets/
+libs/
+*.rhp
+*.rhi
+*.yak
+*.pdb
+*.zip
+*.nupkg
+
+# IDE & OS temporary files
+.vs/
+.vscode/
+*.user
+*.suo
+Thumbs.db
+.DS_Store
+test_*.txt
+_test_*/
